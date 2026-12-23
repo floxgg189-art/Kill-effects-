@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "de.zr1everse.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientPlayerInteractionManagerMixin",
+    "EntityStatusMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

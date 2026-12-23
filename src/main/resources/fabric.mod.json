@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "zr1everse",
+  "version": "${version}",
+  "name": "zR1everse",
+  "description": "Kill- und Maze-Effekte mit eigenem GUI.",
+  "authors": ["OpenAI"],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.zr1everse.ZR1everseClient"
+    ]
+  },
+  "mixins": [
+    "zr1everse.client.mixins.json"
+  ],
+  "depends": {
+    "minecraft": ">=1.21.1",
+    "fabricloader": ">=0.16.9",
+    "fabric-api": "*"
+  }
+}
